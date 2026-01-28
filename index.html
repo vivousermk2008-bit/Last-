@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farewell Ceremony – Batch 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg,#ffe4e1,#fff0f5,#ffd1dc);
+  background-size: 400% 400%;
+  animation: gradientShift 20s ease infinite;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+  overflow-x: hidden;
+  position: relative;
+}
+@keyframes gradientShift {
+  0% {background-position:0% 50%;}
+  50% {background-position:100% 50%;}
+  100% {background-position:0% 50%;}
+}
+
+/* INVITATION CONTAINER - GLASSMORPHISM */
+.invitation {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 30px 40px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1;
+}
+
+/* HEADERS */
+h1,h2,h3 { font-family:'Dancing Script',cursive; }
+h1{font-size:3em;color:#d63384;margin-bottom:10px;}
+h2{font-size:2em;color:#6f42c1;margin-bottom:5px;}
+h3{font-size:1.5em;margin:15px 0;color:#e83e8c;}
+p{margin:10px 0;line-height:1.5;}
+.tagline{font-size:1.5em;color:#6f42c1;margin-bottom:20px;}
+
+/* SECTION CARDS */
+.section-card {
+  background: rgba(255,255,255,0.3);
+  border-radius: 20px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 600px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.section-card:hover{
+  transform: scale(1.05) rotate(-1deg);
+  box-shadow: 0 12px 35px rgba(255,182,193,0.4);
+}
+
+/* PULSE FLOWERS */
+.section-card::before,.section-card::after{
+  content:'';
+  position:absolute;width:140px;height:140px;border-radius:50%;
+  background: radial-gradient(circle,#ffb6c1,#ff69b4,#ffc0cb);
+  animation: pulseColor 8s ease-in-out infinite alternate;
+  z-index:-1;
+}
+.section-card::before{top:-40px;left:-40px;}
+.section-card::after{bottom:-40px;right:-40px;}
+@keyframes pulseColor{
+  0%{background:radial-gradient(circle,#ffb6c1,#ff69b4,#ffc0cb);}
+  25%{background:radial-gradient(circle,#ff69b4,#ffc0cb,#ffe4e1);}
+  50%{background:radial-gradient(circle,#ffc0cb,#ffe4e1,#ffb6c1);}
+  75%{background:radial-gradient(circle,#ffe4e1,#ffb6c1,#ff69b4);}
+  100%{background:radial-gradient(circle,#ffb6c1,#ff69b4,#ffc0cb);}
+}
+
+/* HIGHLIGHTS */
+.highlights{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;}
+.highlight-item{
+  background:#ffe4e1;
+  padding:10px 15px;
+  border-radius:12px;
+  font-weight:600;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition:transform 0.2s,box-shadow 0.2s;
+}
+.highlight-item:hover{
+  transform:translateY(-5px);
+  box-shadow:0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* COUNTDOWN */
+.countdown{font-size:1.8em;color:#d63384;margin:20px 0;font-weight:600;}
+
+/* FOOTER NOTE */
+.footer-note{font-size:1.2em;margin-top:25px;color:#6f42c1;}
+
+/* MEMORY CAROUSEL */
+.carousel{
+  display:flex;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+  gap:15px;
+  padding:10px 0;
+}
+.carousel img{
+  width:200px;
+  height:120px;
+  object-fit:cover;
+  border-radius:15px;
+  cursor:pointer;
+  transition:transform 0.3s;
+}
+.carousel img:hover{transform:scale(1.05);}
+.carousel::-webkit-scrollbar{display:none;}
+</style>
+</head>
+<body>
+
+<div class="invitation">
+  <h1>🎓 Farewell Ceremony – Batch 2026 🎓</h1>
+  <p class="tagline">✨ Every ending is a new beginning… ✨</p>
+  <h2>YOU ARE CORDIALLY INVITED</h2>
+  <h3>🏫 M.G.M. Higher Secondary School</h3>
+  <p><strong>Dreams • Growth • Memories</strong> — A journey that will never fade…</p>
+
+  <div class="section-card" data-msg="“Wishing you all the success and happiness!” - Mrs. Sharma">
+    <h3> Theme</h3>
+    <p>“Turning Pages, Writing Futures”</p>
+    <p>🎶 An evening woven with memories, music, emotions, and gratitude…</p>
+  </div>
+
+  <div class="section-card" data-msg="“Capture every moment and cherish it forever!” - Mr. Patel">
+    <h3>💖 Moments That Will Stay Forever</h3>
+    <p>📸 Photos • Games • Dance • Music • 🎥 Video Tribute</p>
+  </div>
+
+  <div class="section-card" data-msg="“Farewell to a wonderful batch!” - Principal">
+    <h3>🕰 Programme Highlights</h3>
+      <div class="highlight-item">✨Cultural Performances</div>
+      <div class="highlight-item">🎥 Walking Down Memory Lane</div>
+      <div class="highlight-item">🙏 Teacher's Blessings</div>
+      <div class="highlight-item">💐 A Final Goodbye</div>
+    </div>
+  </div>
+
+  <div class="section-card" data-msg="“Looking forward to seeing you all at the ceremony!” - Class XI">
+    <h3>📅 Date & Venue</h3>
+    <p><strong>Date:</strong> 7 February 2026</p>
+    <p><strong>Time</strong> 9:30am</p>
+    <p><strong>Venue:</strong> School Campus</p>
+    <p><strong>Guests:</strong> Class XII Students & MGM staffs</p>
+    <p><strong>Hosted by:</strong> Class XI</p>
+  </div>
+
+  <div class="countdown" id="countdown"></div>
+  <p class="footer-note">This is not goodbye… It is a thank you, a promise, and a memory that lives forever. 🌸 Once a student, always family. 🌸</p>
+
+  </div>
+
+<script>
+// CLICK TO SHOW MESSAGES
+document.querySelectorAll('.section-card').forEach(card=>{
+  card.addEventListener('click',()=>{
+    alert(card.dataset.msg);
+  });
+});
+
+// COUNTDOWN
+const countdown=document.getElementById('countdown');
+const eventDate=new Date("February 7, 2026 9:30:00").getTime();
+setInterval(()=>{
+  const now=new Date().getTime();
+  const dist=eventDate-now;
+  const d=Math.floor(dist/(1000*60*60*24));
+  const h=Math.floor((dist%(1000*60*60*24))/(1000*60*60));
+  const m=Math.floor((dist%(1000*60*60))/(1000*60));
+  const s=Math.floor((dist%(1000*60))/1000);
+  countdown.innerHTML=`⏳ ${d}d ${h}h ${m}m ${s}s left`;
+},1000);
+</script>
+</body>
+</html>
